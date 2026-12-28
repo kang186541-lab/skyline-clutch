@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" fill="none">
+<defs>
+ <radialGradient id="mist"><stop stop-color="#fd94ff"/><stop offset=".5" stop-color="#9851fe" stop-opacity=".8"/><stop offset="1" stop-color="#6235ed" stop-opacity="0"/></radialGradient>
+ <linearGradient id="stone" x2=".6" y2="1"><stop stop-color="#ffdeff"/><stop offset=".42" stop-color="#bb72fd"/><stop offset="1" stop-color="#4915c6"/></linearGradient>
+ <linearGradient id="cut" x2=".2" y2="1"><stop stop-color="#ffcaff"/><stop offset="1" stop-color="#873bec"/></linearGradient>
+ <linearGradient id="dark" x2=".2" y2="1"><stop stop-color="#0a1335"/><stop offset="1" stop-color="#6d3ac0"/></linearGradient>
+ <filter id="fire" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+ <path id="bolt" d="M481-20 425 70l30-8-45 84 33-12-28 59 20-18-12 30 52-65-24 8 45-84-31 11 39-95"/>
+ <path id="spark" d="M0-11 2-2 10 0 2 2 0 12-2 2-11 0-2-2Z"/>
+ <g id="shard"><path d="M0-42 19-6 4 41-16 3Z" fill="url(#stone)" stroke="#e5b2ff" stroke-width="2"/><path d="M0-42 2-1 19-6 4 41-16 3 2-1Z" fill="#491496"/><path d="M-16 3 2-1 4 41Z" fill="#9b5af6"/></g>
+</defs>
+<ellipse cx="432" cy="179" rx="239" ry="225" fill="url(#mist)"/>
+<g stroke="#d4b4ff" opacity=".58">
+ <circle cx="425" cy="179" r="158" stroke-dasharray="51 17 5 20 1 6"/>
+ <circle cx="425" cy="179" r="141" stroke-width="1.5"/>
+ <circle cx="425" cy="179" r="134" stroke-width="4" stroke-dasharray="1 14"/>
+ <path d="m425 33 150 152-150 135-150-135z"/>
+</g>
+<path fill="url(#dark)" d="m620 36-37 79-3 34-47 70-17 85-228-19-45-74-22-93-41-34-47 335h487Z"/>
+<path d="m612 114-42 71-9 57-41 67m-277-50 44 22-26-88" stroke="#a56bff" stroke-width="3"/>
+<ellipse cx="428" cy="314" rx="165" ry="43" fill="#1f1548" stroke="#6446bc" stroke-width="10"/>
+<ellipse cx="428" cy="307" rx="138" ry="32" fill="#6235b8" stroke="#ae6aff" stroke-width="3"/>
+<ellipse cx="428" cy="305" rx="100" ry="19" fill="#ed93ff" filter="url(#fire)"/>
+<ellipse cx="428" cy="304" rx="84" ry="12" stroke="#fff6ff" stroke-width="2" opacity=".87"/>
+<g stroke-width="2" stroke-linejoin="round">
+ <path d="m418 55 71 66 14 60-72 108-80-95 7-63Z" fill="url(#stone)" stroke="#f5c6ff"/>
+ <path d="m418 55 7 96-67-20z" fill="#ebbbff" stroke="#ffe7ff"/>
+ <path d="m418 55 71 66-64 30z" fill="#a267ec" stroke="#fcccff"/>
+ <path d="m358 131 67 20-74 43z" fill="#7236de" stroke="#d886ff"/>
+ <path d="m425 151 78 30-14-60z" fill="#5b1db4" stroke="#c382ff"/>
+ <path d="m351 194 74-43 6 138z" fill="url(#cut)" stroke="#ecacff"/>
+ <path d="m425 151 78 30-72 108z" fill="#6d2ccb" stroke="#dba2ff"/>
+ <path d="m431 289 13-81 59-27z" fill="#4221a2" stroke="#ae68ff"/>
+ <path d="m418 55-26 66-34 10z" fill="#fbf5ff"/>
+</g>
+<use href="#shard" transform="translate(330 126) rotate(-23) scale(.86)"/>
+<use href="#shard" transform="translate(530 187) rotate(25) scale(.91)"/>
+<use href="#shard" transform="translate(501 256) rotate(44) scale(.55)"/>
+<use href="#shard" transform="translate(322 212) rotate(-30) scale(.55)"/>
+<path d="m259 92 41 66-5 13 51 34-6 6 70-5m147-120-27 32 7 6-28 36 10 7-68 19" stroke="#ffcfeb" stroke-width="3"/>
+<use href="#bolt" fill="#fed799" stroke="#ffa444" stroke-width="7" filter="url(#fire)"/>
+<use href="#bolt" fill="#fff1b7" stroke="#fffde1" stroke-width="2"/>
+<path d="m421 191-25 32 11-5-26 37" stroke="#fff8c7" stroke-width="4"/>
+<g fill="#fff6f7"><use href="#spark" x="369" y="81"/><use href="#spark" x="548" y="97"/><use href="#spark" x="368" y="248"/><use href="#spark" x="530" y="257"/><use href="#spark" x="292" y="188"/><use href="#spark" x="421" y="193" transform="translate(-210 -96) scale(1.5)"/></g>
+</svg>

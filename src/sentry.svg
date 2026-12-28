@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 420" fill="none">
+<defs>
+ <linearGradient id="shell" x2=".42" y2="1"><stop stop-color="#edfdff"/><stop offset=".4" stop-color="#94e0ff"/><stop offset="1" stop-color="#2470b5"/></linearGradient>
+ <linearGradient id="cheek" x2=".75" y2="1"><stop stop-color="#268dd6"/><stop offset="1" stop-color="#102545"/></linearGradient>
+ <linearGradient id="steel" x2="1" y2=".3"><stop stop-color="#124273"/><stop offset=".56" stop-color="#091d39"/><stop offset="1" stop-color="#237bad"/></linearGradient>
+ <linearGradient id="glass" x2=".9" y2=".4"><stop stop-color="#9dfcff"/><stop offset=".35" stop-color="#16dbff"/><stop offset="1" stop-color="#1275ff"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#50e8ff" stop-opacity=".95"/><stop offset="1" stop-color="#006aff" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".9" fill="#dff" opacity=".4"/></pattern>
+ <filter id="glow" x="-60%" y="-100%" width="220%" height="300%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<ellipse cx="440" cy="188" rx="270" ry="240" fill="url(#aura)"/>
+<path d="M582 0 318 321h53L620 19V0M239 420 620 46v37L317 420" fill="#85e5ff" opacity=".13"/>
+<g stroke="#68e5ff" opacity=".54">
+ <circle cx="455" cy="171" r="149" stroke-dasharray="83 10 18 9 51 32"/>
+ <circle cx="455" cy="171" r="160" stroke-width="4" stroke-dasharray="1 10"/>
+ <path d="M588 19 231 373M591 340H308L263 295H102M620 66H486L375 180H254"/>
+</g>
+<path d="M320 71H201L88 184h129z" fill="url(#dots)" opacity=".5"/>
+<g fill="#78ecff"><path d="m260 115 92-83h16l-82 83zm36 0 55-58-40 58zm232 128 92-96v31l-62 65z" opacity=".6"/>
+ <path d="m324 50 3-11 3 11 11 3-11 2-3 12-3-12-11-2zm232 42 3-9 2 9 9 3-9 2-2 10-3-10-9-2z"/></g>
+<!-- Original target drone, angular flight shell and illuminated visor. -->
+<g transform="rotate(-9 452 194)" stroke="#081a34" stroke-width="4" stroke-linejoin="round">
+ <path d="M474 135 576 56l-35 127-20 30-52 14Z" fill="url(#cheek)"/>
+ <path d="m507 119 58-47-37 67-28 5Z" fill="#6bd9ff" stroke-width="2"/>
+ <path d="M395 182 365 240l-68 47-48 127h342l-58-111-54-51-10-75Z" fill="url(#steel)"/>
+ <path d="m403 199-16 42 51 42 44-18-14-84z" fill="#0a172d"/>
+ <path d="m409 240 48 10 24-23m-75 25 46 14 30-24" stroke="#286996" stroke-width="5"/>
+ <path d="m355 119 26-53 65-17 57 10 45 52-7 62-41 47-49 14-49-20-36-43z" fill="url(#shell)"/>
+ <path d="m450 52-27 29 17 30 41 24 43-28 14 57-38 53-47 12-26-51 10-60" fill="url(#cheek)" stroke-width="2"/>
+ <path d="m348 107 31-41 47-14 32 6-36 27-14 45-47 3Z" fill="url(#shell)"/>
+ <path d="m352 108 48-18 31 6 20 38-16 54-53 31-31-17-12-50z" fill="#0b1d39"/>
+ <path d="m333 140 31-25 52-8 49 40-28 36-66 1-29-14z" fill="#061932"/>
+ <path d="m333 135 16-37 30-32 47-14-20 28-25 7-9 17 55-4 10 12-67 16z" fill="url(#shell)"/>
+ <path d="m341 148 37-11 64-6-33 24-47 10-17-5Z" fill="url(#glass)" stroke-width="1"/>
+ <path d="m345 150 41-10 50-7" stroke="#e5ffff" stroke-width="4"/>
+ <path d="m381 178 39-14 30-16 12 27-23 41-38 22-29-17-7-31z" fill="url(#shell)"/>
+ <path d="m345 166 28 9 15 20 14 42-32-11-16-31-10-7z" fill="url(#steel)"/>
+ <path d="m348 181 12 8 13 27 21 12m18-11 34-42" stroke="#66dfff" stroke-width="3"/>
+ <path d="m446 122 32-16 36 27-6 49-34 24-39-24z" fill="#123663"/>
+ <path d="m453 132 23-13 25 20-4 34-23 18-27-15z" fill="url(#steel)" stroke="#71dbff" stroke-width="3"/>
+ <path d="m460 143 15-8 14 12-3 18-13 9-15-9Z" fill="#22cbf5" stroke-width="2"/>
+ <path d="m397 282 106-75 43 17-21 63-85 40-74-4Z" fill="url(#shell)"/>
+ <path d="m405 283 97-70 34 13-74 28-42 44" fill="#a9f2ff" stroke="none"/>
+ <path d="M399 285 332 234l-29 29 32 48 45 20zm-44-21-18 18-17-17 13-13Z" fill="#17609b"/>
+ <path d="m378 332-43-28-47-4 13 54 98 58 102-65-20-57-57-5z" fill="url(#cheek)"/>
+ <path d="m441 322 54-71 74-3 41 57 2 89-145 5z" fill="url(#shell)"/>
+ <path d="m461 330 43-56 58-6 31 41-47-7-29 25-7 50z" fill="url(#steel)"/>
+ <path d="m540 267 29-17 42 57-25-13z" fill="#61d2ff"/>
+ <path d="m534 314 35 4-9 23-34-3z" fill="#ff4655" stroke-width="2"/>
+</g>
+<path d="M327 168 393 145l37-8-19 29-79 18" stroke="#09dfff" stroke-width="10" filter="url(#glow)"/>
+<g transform="translate(368 159)" stroke="#efffff" stroke-width="2.2">
+ <circle r="56" stroke-dasharray="39 49" transform="rotate(-20)" opacity=".85"/>
+ <path d="M-75 0h33m84 0h33M0-74v31M0 43v31"/>
+ <circle r="4.5" fill="#ff4655" stroke-width="1.4"/>
+</g></svg>

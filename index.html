@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="Two 45-second esports challenges. Play on the booth screen or a phone, then take your score card home.">
+  <title>Skyline Clutch · Booth Arcade</title>
+  <link rel="icon" href="./src/crest.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="trophy" viewBox="0 0 24 24"><path d="M6 3h12v5c0 4-3 7-6 7s-6-3-6-7zM6 5H2v2c0 3 2 5 5 5m11-7h4v2c0 3-2 5-5 5m-5 3v5m-5 1h10"/></symbol>
+ <symbol id="volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14"/></symbol>
+ <symbol id="silence" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 9l6 6m0-6-6 6"/></symbol>
+ <symbol id="full" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+ <symbol id="qr" viewBox="0 0 24 24"><path d="M3 3h6v6H3zM15 3h6v6h-6zM3 15h6v6H3zm12 0v3h3v3m3-6v1m0 5h-1m-8-9v1m1 8v-1"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17M13 4l8 8-8 8"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M9 2h6M12 5V2m0 7v5l3 1m3-8 2-2"/></symbol>
+ <symbol id="aim" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6M11 12h2"/></symbol>
+ <symbol id="bolt" viewBox="0 0 24 24"><path d="M15 2 4 14h7l-2 8 11-13h-7z"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 9 4v6q-1 7-9 10-8-3-9-10V6zM8 12l3 3 5-6"/></symbol>
+ <symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6"/></symbol>
+</svg>
+<header class="topbar">
+  <div class="brand"><img width="42" height="36" alt="" src="./src/crest.svg"><div><b>CLOUD9 <span>×</span> JETBRAINS</b><small>COMMUNITY ARCADE</small></div></div>
+  <nav aria-label="Game utilities">
+    <button id="phone" class="tool" aria-label="Play on phone" title="Play on phone"><svg><use href="#qr"/></svg><span>Play on phone</span></button>
+    <button id="scores" class="tool" aria-label="Leaderboard" title="Leaderboard"><svg><use href="#trophy"/></svg><span>Leaderboard</span></button>
+    <button id="mute" class="tool" aria-label="Mute sound" title="Mute sound" aria-pressed="false"><svg><use href="#volume"/></svg></button>
+    <button id="fullscreen" class="tool" aria-label="Toggle fullscreen" title="Fullscreen"><svg><use href="#full"/></svg></button>
+    <button id="quit" class="tool" aria-label="Quit game" title="Quit game" hidden><svg><use href="#close"/></svg></button>
+  </nav>
+</header>
+<main>
+  <section id="home" aria-labelledby="title">
+    <div class="masthead">
+      <div class="eyebrow"><i></i>EVENT BOOTH MINI-GAME<i></i></div>
+      <h1 id="title">SKYLINE <em>CLUTCH</em></h1>
+      <p>Pick a challenge. <strong>45 seconds.</strong> Beat the booth.</p>
+    </div>
+    <div class="modes">
+      <button class="mode spike" data-mode="spike" id="spike" aria-label="Play Valorant Spike Clutch, 45 seconds">
+        <img src="./src/sentry.svg" alt="" class="art">
+        <span class="modeinfo">
+          <span class="game"><svg><use href="#aim"/></svg>VALORANT</span>
+          <strong>SPIKE<br>CLUTCH</strong>
+          <span class="summary">Win the 1v3. Dodge flashes.<br>Time the defuse.</span>
+        </span>
+        <span class="action"><span class="key">1</span>Play Spike Clutch<svg><use href="#arrow"/></svg></span>
+      </button>
+      <button class="mode smite" data-mode="smite" id="smite" aria-label="Play League of Legends Baron Smite Race, 45 seconds">
+        <img src="./src/objective.svg" alt="" class="art">
+        <span class="modeinfo">
+          <span class="game"><svg><use href="#bolt"/></svg>LEAGUE OF LEGENDS</span>
+          <strong>BARON<br>SMITE RACE</strong>
+          <span class="summary">Read the burst. Hit Smite.<br>Steal five objectives.</span>
+        </span>
+        <span class="action"><span class="key">2</span>Play Smite Race<svg><use href="#arrow"/></svg></span>
+      </button>
+    </div>
+    <div class="records" aria-label="Local high scores">
+      <button id="bestSpike" data-show="spike"><svg><use href="#trophy"/></svg><span>Spike best</span><b>Set the record</b></button>
+      <button id="bestSmite" data-show="smite"><svg><use href="#trophy"/></svg><span>Smite best</span><b>Set the record</b></button>
+    </div>
+    <footer><span id="scope">LOCAL SCORES · THIS DEVICE</span><span>INDEPENDENT HACKATHON ENTRY</span></footer>
+  </section>
+
+  <section id="play" aria-label="Live game" hidden>
+    <div id="hud">
+      <div class="hudscore"><small>Score</small><b id="points">0</b></div>
+      <div><small>Streak</small><b id="streak">1×</b></div>
+      <div><small id="avgLabel">Avg reaction</small><b id="reaction">—</b></div>
+      <div><small>Accuracy</small><b id="accuracy">—</b></div>
+      <div><small>Grade</small><b id="grade">B</b></div>
+      <div class="timer"><small>Time left</small><b id="time">45.0</b></div>
+    </div>
+    <div class="timeline"><i id="progress"></i></div>
+    <div class="ticker"><b id="stage"></b><span id="status"></span></div>
+    <div id="arena">
+      <canvas id="game" aria-label="Game arena. Use the mode controls below."></canvas>
+      <div id="countdown" role="status">
+        <div class="overline" id="readyMode"></div><b id="count">3</b>
+        <h2 id="guide"></h2><p id="guide2"></p>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="hint"><b id="hint"></b><span id="tip"></span></div>
+      <button id="ability" class="primary"><svg><use href="#shield"/></svg><span>Turn away</span><kbd>Space</kbd></button>
+    </div>
+  </section>
+
+  <section id="finish" aria-labelledby="resultTitle" hidden>
+    <div class="resulthead"><span class="eyebrow" id="resultMode"></span><h2 id="resultTitle">RUN COMPLETE</h2></div>
+    <div class="resultgrid">
+      <article class="receipt">
+        <div class="total"><div><small>Final score</small><strong id="total"></strong></div><b id="rating"></b></div>
+        <div id="stats"></div>
+        <div id="recap"></div>
+        <div class="rankline"><span id="rank"></span><button class="link" id="seeRanks">View board ↗</button></div>
+      </article>
+      <article class="sign">
+        <label for="tag">Your arcade tag</label>
+        <p>Three letters or numbers. No names needed.</p>
+        <form id="entry"><input id="tag" type="text" value="C9A" maxlength="3" minlength="3" required pattern="[A-Za-z0-9]{3}" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-label="Arcade tag">
+          <button id="saveTag" class="primary" type="submit">Save score</button></form>
+        <div id="saved" role="status"></div>
+        <button id="export" class="secondary"><svg><use href="#save"/></svg>Download score card</button>
+        <div id="cardStatus" role="status"></div>
+      </article>
+    </div>
+    <div class="endactions"><button id="homeBtn" class="secondary">Change mode</button><button id="retry" class="primary">Play again <svg><use href="#arrow"/></svg></button></div>
+    <p id="resetTime"></p>
+  </section>
+</main>
+<dialog id="modal">
+  <div class="dialoghead"><h2 id="modalTitle">Leaderboard</h2><button class="tool" id="closeDialog" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+  <section id="boardPanel">
+    <div class="tabs"><button data-tab="spike">Spike Clutch</button><button data-tab="smite">Smite Race</button></div>
+    <div class="boardrow labels"><span>Rank</span><span>Tag</span><span>Grade</span><span>Score</span></div>
+    <ol id="boardRows"></ol>
+    <p id="boardNote"></p>
+  </section>
+  <section id="phonePanel" hidden>
+    <canvas id="qrImage" width="392" height="392" aria-label="QR code for this game"></canvas>
+    <p id="qrMessage"></p><code id="playUrl"></code>
+  </section>
+</dialog>
+<noscript>Enable JavaScript to play Skyline Clutch.</noscript>
+</body></html>
