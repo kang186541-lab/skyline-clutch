@@ -1,4 +1,4 @@
+art-check.png
+qa-*.png
+node_modules/
 dist/
-__pycache__/
-*.pyc
-.DS_Store

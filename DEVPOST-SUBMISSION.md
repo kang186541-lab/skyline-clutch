@@ -1,7 +1,8 @@
 # SKYLINE CLUTCH
 
 **Cloud9 × JetBrains · Sky’s The Limit Hackathon 2026**  
-**Category 3 · Event Booth Mini-Game**
+**Category 3 · Event Booth Mini-Game**  
+[Live playable demo](https://kang186541-lab.github.io/skyline-clutch/) · [Seeded practice mode (`?seed=2027`)](https://kang186541-lab.github.io/skyline-clutch/?seed=2027) · [MIT source repository](https://github.com/kang186541-lab/skyline-clutch)
 
 ## Elevator pitch
 
